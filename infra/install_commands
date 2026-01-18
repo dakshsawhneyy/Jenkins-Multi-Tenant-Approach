@@ -1,0 +1,12 @@
+# jnlp container
+name: jnlp
+image: jenkins/inbound-agent:latest
+Working directory: /home/jenkins/agent
+Arguments to pass to the command: ${computer.jnlpmac} ${computer.name}
+
+
+# TRIVY
+name: trivy
+image: aquasec/trivy:latest
+command to run: cat
+
